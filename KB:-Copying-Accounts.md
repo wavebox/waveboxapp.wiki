@@ -4,7 +4,10 @@ The first thing to do is find out where the configuration files are stored on yo
 
 * **macOS** `~/Library/Application Support/wavebox/` e.g. `/Users/john/Library/Application Support/wavebox/`
 * **Windows** `C:\Users\<User>\AppData\Roaming\wavebox\wavebox\` e.g. `C:\Users\John Doe\AppData\Roaming\wavebox\wavebox\`
-* **Linux** `~/.local/share/wavebox/` e.g. `/home/john/.local/share/wavebox/`
+* **Linux**
+  * **Installed via Snap (64-bit)** `~/snap/wavebox/current/.local/share/wavebox` e.g. ` /home/john/snap/wavebox/current/.local/share/wavebox`
+  * **Installed via Snap (32-bit)** `~/snap/wavebox-ia32/current/.local/share/wavebox` e.g. ` /home/john/snap/wavebox-ia32/current/.local/share/wavebox`
+  * **Other Install methods** `~/.local/share/wavebox/` e.g. `/home/john/.local/share/wavebox/`
 
 Once you've found the `wavebox` configuration folder you need to find four files. (Depending on how you've configured Wavebox, some of these files may not be present. Don't worry, just copy the ones that are). The files to find are...
 
