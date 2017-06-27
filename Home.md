@@ -1,1 +1,1 @@
-Welcome to the waveboxapp wiki!
+The wiki has moved [here](https://wavebox.io/kb)
